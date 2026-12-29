@@ -2647,7 +2647,7 @@ input:disabled + .c-slider:before {
                             <div class="qa-btn qa-red" onclick="quickJump('auction_s2')">
                                 <span class="live-mini-pill">LIVE</span>
                                 <div class="qa-icon-circle"><i class="fa-solid fa-gavel"></i></div>
-                                <span class="qa-title">CAL AUCTION<br>TOUR S2</span>
+                                <span class="qa-title">THE OBSIDIAN LEAGUE CREW<br>TOUR S1</span>
                             </div>
 
                             <!-- 3. PLAYERS PROFILE (TOTAL LIST) -->
@@ -2657,9 +2657,9 @@ input:disabled + .c-slider:before {
                             </div>
 
                             <!-- 4. WEEKLY BEST PLAYER LIST -->
-                            <a href="potw.html" class="qa-btn qa-cyan">
+                            <a href="versus.html" class="qa-btn qa-cyan">
                                 <div class="qa-icon-circle"><i class="fa-solid fa-bolt"></i></div>
-                                <span class="qa-title">WEEKLY BEST<br>PLAYER LIST</span>
+                                <span class="qa-title">PLAYERS<br>COMPARISON</span>
                             </a>
                         </div>
                         <p class="dashboard-subtitle">Live Community Telemetry & Analytics</p>
@@ -2982,7 +2982,7 @@ async function renderAuctionTour(container) {
             switchTourTab('auction'); 
         } else {
             nameSelector.innerHTML = '<option value="">No Tours Found</option>';
-            document.getElementById('tourContent').innerHTML = '<p style="text-align:center; padding:40px; color:var(--text-dim);">No Auction Tournaments created yet.</p>';
+            document.getElementById('tourContent').innerHTML = '<p style="text-align:center; padding:40px; color:var(--text-dim);">No Crew Tournaments created yet.</p>';
         }
     } catch (e) { 
         console.error("Fetch Error:", e);
