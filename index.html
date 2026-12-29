@@ -2362,49 +2362,21 @@ input:disabled + .c-slider:before {
         </li>
         <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0;">
         <li onclick="switchView('soloTour')"><i class="fa-solid fa-user"></i> Solo Challenge</li>
-<li onclick="switchView('auction')"><i class="fa-solid fa-gavel"></i> Auction Tournament</li>
-        <li onclick="switchView('crewTour')">
+        <li onclick="switchView('auction')">
     <i class="fa-solid fa-people-group" style="color: #ec4899; text-shadow: 0 0 10px rgba(236, 72, 153, 0.5);"></i>
     Crew Tournament
         </li>
-<li onclick="switchView('duoTour')">
-    <i class="fa-solid fa-user-group" style="color: #00d1ff; text-shadow: 0 0 10px rgba(0, 209, 255, 0.5);"></i> 
-    Duo Challenge (2v2)
-</li>
-        <li onclick="switchView('quickTour')" style="border-left: 4px solid #ef4444; background: rgba(239, 68, 68, 0.05);">
-    <i class="fa-solid fa-bolt" style="color: #ef4444;"></i> Quick Tour <span style="font-size: 0.6rem; background: #ef4444; color: white; padding: 2px 5px; border-radius: 4px; margin-left: 5px;">LIVE</span>
-        </li>
         <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0;">
         <li onclick="switchView('bdr')"><i class="fa-solid fa-trophy"></i> BDR Rankings</li>
-        <li onclick="window.location.href='bdr-global.html'">
-    <i class="fa-solid fa-globe" style="color:#a855f7;"></i> Global BDR (Solo)
-        </li>
         <li onclick="switchView('market')"><i class="fa-solid fa-chart-line"></i> Market Value</li>
         <li onclick="switchView('teamBDR')">
     <i class="fa-solid fa-trophy"></i> Club Championship
         </li>
-        <li onclick="window.location.href='trending.html'">
-    <i class="fa-solid fa-fire"></i> Trending Players
-        </li>
-        <li onclick="window.location.href='potw.html'">
-    <i class="fa-solid fa-chart-line"></i> Player Of The Week
-        </li>
-        <li onclick="window.location.href='transfer.html'">
-    <i class="fa-solid fa-cart-shopping"></i> Transfer Market
-        </li>
-        <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0;">
-        <li onclick="window.location.href='calender.html'"><i class="fa-solid fa-calendar"></i> Nexus Calendar</li>
-        <li onclick="switchView('trophies')"><i class="fa-solid fa-award"></i> Trophies</li>
-        <li onclick="window.location.href='ucl.html'"><i class="fa-solid fa-shield-halved"></i> UCL</li>
-        <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0;">
-        <li onclick="window.location.href='live-support.html'"><i class="fa-solid fa-robot"></i> Live Support Bot</li>
+        
         <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0;">
         <li onclick="switchView('uptime')"><i class="fa-solid fa-signal"></i> Uptime & Stats</li>
         <li onclick="window.location.href='storage.html'"><i class="fa-solid fa-database"></i> Database Storage</li>
         <hr style="border: 0; border-top: 1px solid var(--border); margin: 10px 0;">
-        <li id="installBtn" style="display:none; cursor:pointer; color:var(--accent); font-weight:bold;">
-    <i class="fa-solid fa-download"></i> Install App
-        </li>
     </ul>
 </div>
 <div id="menu-overlay" onclick="toggleMenu()"></div>
@@ -2437,8 +2409,7 @@ input:disabled + .c-slider:before {
             <div class="dropdown-row">
                 <select><option>2026</option></select>
                 <select>
-                    <option>Season 2 • Current</option>
-                    <option>Season 1 </option>
+                    <option>Season 1 • Current</option>
                 </select>
                 <div class="announcement-wrapper" id="annTrigger" onclick="toggleAnnouncements()">
         <i class="fa-solid fa-bell"></i>
@@ -2457,7 +2428,7 @@ input:disabled + .c-slider:before {
     </div>
 </div>
             
-            <h1 class="league-title">NEXUS LEGENDS<br>Players Data</h1>
+            <h1 class="league-title">Nexus Legends<br>Players Data</h1>
             <div class="league-leader">
     League leader <b id="leaderDisplay">Loading...</b>
             </div>
@@ -2950,30 +2921,13 @@ function switchView(viewName) {
     } else if (viewName === 'auction') {
         title.innerText = "AUCTION TOUR";
         renderAuctionTour(container);
-    } else if (viewName === 'crewTour') {
-        if(title) title.innerText = "CREW TOURNAMENT";
-        renderCrewTour(container);
     } else if (viewName === 'soloTour') {
         title.innerText = "SOLO TOUR";
         renderSoloTour(container);
-    } else if (viewName === 'duoTour') {
-    title.innerText = "DUO CHALLENGE • 2V2";
-    renderDuoTour(container);
-    } else if (viewName === 'quickTour') {
-    title.innerText = "QUICK TOUR • INDEPENDENT KNOCKOUT";
-        renderQuickTour(container);
     } else if (viewName === 'teamBDR') {
     title.innerText = "CHAMPIONSHIP STANDINGS";
     renderTeamBDR(container);
-        } else if (viewName === 'quick') {
-        title.innerText = "QUICK TOUR";
-        renderQuickTour(container);
-    } else if (viewName === 'Weekend') {
-        title.innerText = "WEEKEND SERIES";
-        renderWeekendSeries(container);
-    } else if (viewName === 'trophies') {
-        if(title) title.innerText = "TROPHIES";
-        renderTrophiesView(container);
+        
     }
 }
 
